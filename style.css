@@ -1,0 +1,177 @@
+body {
+  font-family: sans-serif;
+  background-color: rgb(230,230,230);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card{
+  background-color:white;
+  border-radius: 15px;
+  padding:40px;
+  height:440px;
+  animation:fadeInDown;
+  animation-duration: 1.5s;
+}
+
+ h1 {
+    color:#152ebc;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    position: relative;
+    top: 0;
+    margin:20px auto 30px;
+  }
+
+.spinner {
+  position:relative;
+  top:-285px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  height: 200px;
+  width: 200px;
+  animation: spin linear infinite;
+  animation-duration: 5s;
+  background-image:url(https://images.pdimagearchive.org/collections/jacob-van-maerlant-der-naturen-bloeme/der-naturen-bloeme-00043.jpeg?width=731&height=800);
+  background-size: 150% ;
+  background-position:center;
+}
+
+ .spinner.stopped { animation-play-state: paused; }
+
+.spinner-arrow {
+  visibility: hidden;
+    position: absolute;
+    top: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-bottom: 14px solid #e74c3c;
+    z-index: 5;
+  }
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.target-label {
+  visibility: hidden;
+  position: relative;
+  text-align: center;
+  width: 70px;
+  font-size: 10px;
+  color: var(--accent);
+  white-space: nowrap;
+  font-weight: 700;
+  border-style: solid;
+  padding: 10px;
+  margin: 0 auto;
+}
+
+.target-notch {
+  visibility: hidden;
+  position: relative;
+  bottom:-8px;
+  width: 12px;
+  height: 12px;
+  margin: auto;
+  background: blue;
+  border-radius: 50%;
+  border-style: solid;
+}
+
+.controls {
+  margin: 60px auto 30px;
+  width: 100px;
+}
+
+.btn-stop {
+  position: relative;
+  top:-285px;
+  width: 100%;
+  padding: 11px;
+  background-color: #152ebc;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition-duration: 0.5s;
+  letter-spacing: 0.01em;
+  animation:flash infinite;
+  animation-duration:2s;
+}
+
+.btn-stop:hover { 
+  background-color: white;
+  border-style: solid; 
+  color: #152ebc;
+ }
+
+.overlay{
+display: none;
+position: fixed; 
+inset: 0; 
+background: rgba(0,0,0,0.5); 
+boder-style: none;
+font-size:18px;
+}
+
+.verfied{
+  display:none;
+color:green;
+}
+
+.failed{
+  display:none;
+}
+
+.overlayCard{
+  background: white;
+  border-radius: 15px;
+  padding: 16px 64px ;
+  text-align: center;
+  margin: auto;
+  max-width:200px;
+  animation:bounceIn;
+  animation-duration:1.2s;
+}
+
+#spinnerBackground{
+  position: relative;
+  margin: auto;
+  border-radius:15px;
+}
+
+#resetBtn {
+  padding: 11px;
+  background-color: #152ebc;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition-duration: 0.5s;
+  letter-spacing: 0.01em;
+}
+
+#resetBtn:hover { 
+  background-color: white;
+  border-style: solid; 
+  color: #152ebc;
+ }
